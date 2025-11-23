@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;  
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(23, 135, 240);
+}
+
+
+main {
+    line-height: 1.6;
+    font-size: 1.5rem;
+    width: 80%;
+    text-align: left;
+    margin: 0 auto;
+    margin-top: 50px;
+    margin-bottom: 3rem;
+    border: solid black 1px;
+    border-radius: 10px;
+    padding: 2rem;
+    background-color: rgb(247, 131, 65);
+}
+/*Beginign of Main ↓*/
+
+/*Begining of Nav Bar ↓*/
+.nav__bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+
+}
+
+#top {
+    margin-left: 20px;
+    font-weight: bold;
+    font-size: 4rem;
+    text-shadow: black 2px 2px 4px;
+    color: white;
+}
+
+.link__nav {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+    font-family: Arial, sans-serif;
+    margin-left: 10px;
+    margin: 4px;
+    
+}
+
+/*End of Nav Bar*/
+
+/*Begining of Main ↓ */
+
+
+li {
+    background-color: orange;
+    text-align: center;
+    width: 8rem;
+    padding: 1rem;
+    border: solid black 1px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+li:hover {
+    background-color: darkorange;
+    cursor: pointer;
+}
+
+
+
+h2, h3{
+    margin: 3rem;
+    text-align: center;
+
+}
+
+h2 {
+    color: white;
+    text-shadow: black 4px 4px 2px;
+}
+
+h3 {
+     color: white;
+     text-shadow: black 4px 4px 2px;
+}
+
+
+.left__nav--container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text__right--container {
+    width: 70%;
+    margin-left: 4rem;
+}
+
+
+.left__nav--container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+
+.right__nav--container {
+    display: flex;
+    justify-content: center;
+    flex-direction: row-reverse; 
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.text__left--container {
+    width: 70%;
+    margin-left: 4rem;
+}
+
+.img__right--container {
+    margin-left: 2rem;
+}
+
+/*End of Main*/
+
+/*Begging of Footer ↓*/
+
+.footer__container {
+    flex-wrap: wrap;
+    margin: auto;
+    align-items: center;
+    background-color: seashell;
+}
+
+.footer__details--container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+    font-size: 1rem;
+    padding: 1.5rem;
+
+}
+
+/*End of Footer*/
